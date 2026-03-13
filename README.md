@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Chen Minghui
 
-<!--
-**chenmh-dev/chenmh-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer focused on building structured APIs and clean backend architecture.
 
-Here are some ideas to get you started:
+## Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- Flask
+- SQLite
+- REST API design
+- Token-based authentication
+
+## Projects
+
+### Task Manager API
+A backend API for managing projects, tasks, and task comments with authentication and resource-level authorization.
+
+### Backend Experiment
+A practice project exploring backend engineering patterns including layered architecture, validation, and logging.
