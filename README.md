@@ -12,6 +12,9 @@ Backend developer focused on building structured APIs and clean backend architec
 
 ## Projects
 
+### Chat System API
+A backend chat system API supporting authentication, direct conversations, message handling, layered architecture, and resource-level authorization.
+
 ### Task Manager API
 A backend API for managing projects, tasks, and task comments with authentication and resource-level authorization.
 
